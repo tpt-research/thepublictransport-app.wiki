@@ -1,0 +1,3 @@
+We provide API Keys for developers for Google Maps (if you don't want to generate them by yourself). We can look at the measurements and see if something is completely wrong.
+
+This is some way of trust we want to give our contributors. If we see, however, that the abuse of our APIKeys is increasing, we will consider whether we will continue to offer this service or only offer it to a limited extent.
