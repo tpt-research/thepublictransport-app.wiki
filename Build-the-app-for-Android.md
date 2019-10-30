@@ -1,5 +1,3 @@
-# Build the app for Android
-
 No we don't have iOS support yet, but we would like to in far future. This page should explain how to build/run the The Public Transport app !
 
 ## Requirements
